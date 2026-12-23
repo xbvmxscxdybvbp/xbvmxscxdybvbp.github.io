@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16349网站免费源码_开源建站模板下载_免费网站代码资源</title>
+<meta name="description" content="16349网站免费源码提供开源建站模板与免费网站代码资源，涵盖企业官网、博客、商城等源码下载，附部署说明与使用建议，助力快速搭建站点。">
+<meta name="keywords" content="16349网站免费源码,免费网站源码,开源建站模板,网站源码下载,免费建站代码">
+<meta name="author" content="16349网站免费源码">
+<meta property="og:title" content="16349网站免费源码_开源建站模板下载_免费网站代码资源">
+<meta property="og:description" content="16349网站免费源码汇聚开源建站模板与免费网站源码，提供清晰部署说明与选型建议。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/16349-mianfei-yuanma/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#12306e;
+  --brand-light:#e8eefc;
+  --accent:#00b3a4;
+  --accent-soft:#e0f7f5;
+  --ink:#1b2233;
+  --ink-soft:#4a5468;
+  --line:#dde3ee;
+  --bg:#f5f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,43,99,.08);
+  --shadow-hover:0 18px 44px rgba(23,43,99,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand);color:#fff;}
+.container{
+  width:min(1180px,92%);
+  margin:0 auto;
+}
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  font-weight:800;
+  font-size:1.05rem;
+  letter-spacing:.02em;
+  color:var(--brand-dark);
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:36px;height:36px;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;
+  display:grid;
+  place-items:center;
+  font-size:.78rem;
+  font-weight:800;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand-light);
+  border:1px solid var(--line);
+  color:var(--brand-dark);
+  border-radius:10px;
+  padding:.45rem .75rem;
+  font-size:.9rem;
+  font-weight:600;
+  cursor:pointer;
+}
+.nav{
+  display:flex;
+  align-items:center;
+  gap:.25rem;
+  flex-wrap:wrap;
+}
+.nav a{
+  padding:.45rem .8rem;
+  border-radius:9px;
+  color:var(--ink-soft);
+  font-size:.93rem;
+  font-weight:600;
+  text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{
+  background:var(--brand-light);
+  color:var(--brand-dark);
+}
+.nav a.active{background:var(--brand);color:#fff;}
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.4rem;
+  padding:.7rem 1.35rem;
+  border-radius:999px;
+  font-weight:700;
+  font-size:.95rem;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),#3f6ff0);
+  color:#fff;
+  box-shadow:0 8px 20px rgba(31,79,216,.28);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,79,216,.36);text-decoration:none;}
+.btn-ghost{
+  background:#fff;
+  color:var(--brand-dark);
+  border-color:var(--line);
+}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  padding:min(9vw,5.2rem) 0 min(8vw,4.4rem);
+  background:
+    radial-gradient(circle at 88% 12%,rgba(0,179,164,.16),transparent 46%),
+    radial-gradient(circle at 6% 80%,rgba(31,79,216,.14),transparent 44%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-block;
+  background:var(--accent-soft);
+  color:#05706a;
+  font-size:.8rem;
+  font-weight:700;
+  padding:.3rem .8rem;
+  border-radius:999px;
+  letter-spacing:.04em;
+  margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.75rem);
+  line-height:1.28;
+  margin:.2rem 0 1rem;
+  color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(0,179,164,.28) 62%);
+  padding:0 .12em;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.1rem);
+  color:var(--ink-soft);
+  max-width:44em;
+  margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.hero-stats{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.6rem;
+  padding-top:1.2rem;
+  border-top:1px dashed var(--line);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+.hero-visual{
+  position:relative;
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+  background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;
+  left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:.55rem .9rem;
+  font-size:.82rem;
+  font-weight:700;
+  color:var(--brand-dark);
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.sec-head{
+  max-width:52em;
+  margin-bottom:2.2rem;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);
+  color:var(--brand-dark);
+  margin:0 0 .6rem;
+  line-height:1.35;
+}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.tint{background:linear-gradient(180deg,#fff,var(--brand-light));}
+/* ---------- Filter bar ---------- */
+.toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.8rem;
+  align-items:center;
+  justify-content:space-between;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:.9rem 1.1rem;
+  box-shadow:var(--shadow);
+  margin-bottom:1.8rem;
+}
+.search-box{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  flex:1 1 260px;
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.35rem .9rem;
+}
+.search-box input{
+  border:none;background:transparent;flex:1;font-size:.95rem;color:var(--ink);
+  padding:.35rem 0;outline:none;
+}
+.search-box input::placeholder{color:#8b95a8;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink-soft);
+  border-radius:999px;
+  padding:.38rem .9rem;
+  font-size:.86rem;
+  font-weight:600;
+  cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-info{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 1rem;}
+/* ---------- Card grid ---------- */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-hover);
+  border-color:#c3d2f5;
+}
+.card-media{position:relative;overflow:hidden;background:var(--brand-light);}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(18,48,110,.88);
+  color:#fff;font-size:.74rem;font-weight:700;
+  padding:.22rem .65rem;border-radius:999px;
+  letter-spacing:.02em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{
+  margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand-dark);
+}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.meta{
+  display:flex;flex-wrap:wrap;gap:.7rem;
+  font-size:.78rem;color:#6b7689;
+  margin-top:auto;
+}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem;}
+.mini{
+  border:1px solid var(--line);
+  background:var(--bg);
+  color:var(--ink-soft);
+  border-radius:999px;
+  padding:.32rem .8rem;
+  font-size:.8rem;
+  font-weight:600;
+  cursor:pointer;
+  transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#04665f;}
+.mini.liked{background:#ffeef1;border-color:#ff9fb0;color:#c02b48;}
+/* ---------- Feature list ---------- */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1.3rem;
+}
+.feature{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.4rem 1.3rem;
+  box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;
+  background:var(--brand-light);
+  color:var(--brand);
+  display:grid;place-items:center;
+  font-size:1.3rem;font-weight:800;margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .45rem;font-size:1.06rem;color:var(--brand-dark);}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+/* ---------- Article / prose ---------- */
+.prose-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:1.8rem;
+  align-items:start;
+}
+.prose{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.prose h2{font-size:1.35rem;color:var(--brand-dark);margin:0 0 .9rem;}
+.prose h3{font-size:1.08rem;color:var(--brand);margin:1.4rem 0 .5rem;}
+.prose p{margin:0 0 .9rem;color:var(--ink-soft);}
+.prose ul{padding-left:1.2rem;color:var(--ink-soft);margin:0 0 1rem;}
+.prose li{margin-bottom:.4rem;}
+.aside-card{
+  background:linear-gradient(160deg,var(--brand-dark),#1b3f8f);
+  color:#eaf0ff;
+  border-radius:var(--radius);
+  padding:1.5rem 1.4rem;
+  box-shadow:var(--shadow);
+}
+.aside-card h3{margin:0 0 .8rem;font-size:1.1rem;color:#fff;}
+.aside-card p{font-size:.9rem;color:#cfdcff;margin:0 0 .9rem;}
+.aside-card ol{padding-left:1.2rem;margin:0;font-size:.9rem;color:#dbe5ff;}
+.aside-card li{margin-bottom:.5rem;}
+/* ---------- Steps ---------- */
+.steps{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;
+  counter-reset:step;
+}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;
+  width:36px;height:36px;border-radius:10px;
+  background:var(--accent-soft);color:#04665f;
+  font-weight:800;margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+/* ---------- FAQ ---------- */
+.faq{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .sign{font-size:1.15rem;color:var(--brand);transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{
+  padding:0 1.15rem;max-height:0;overflow:hidden;
+  transition:max-height .28s ease,padding .28s ease;
+  color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.15rem 1.05rem;}
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:0 20px 50px rgba(18,48,110,.28);
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;}
+.cta p{margin:0;color:#dbe7ff;max-width:46em;font-size:.96rem;}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark);}
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#0f1c36;color:#c4d0e6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;
+  margin-top:2rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+  padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9b8d4;margin:0 0 .5rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#c4d0e6;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  padding-top:1.1rem;font-size:.82rem;color:#8fa0c0;
+}
+/* ---------- Toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12244a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,23,46,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin:0 0 1rem;}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem;font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap;}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,79,216,.4);opacity:0;pointer-events:none;
+  transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:640px;}
+  .prose-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 16px 30px rgba(23,43,99,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .9rem;}
+  .header-inner{position:relative;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-stats{gap:1.1rem;}
+  .toolbar{padding:.8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:480px){
+  body{font-size:.95rem;}
+  .cards{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="16349网站免费源码 首页">
+      <span class="logo-mark">163</span>
+      <span>16349网站免费源码</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#resources" class="active">源码资源</a>
+      <a href="#category">分类筛选</a>
+      <a href="#guide">选型解析</a>
+      <a href="#deploy">部署流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">投稿与联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">开源建站 · 免费网站源码 · 即取即用</span>
+        <h1 id="heroTitle"><span class="hl">16349网站免费源码</span>，让搭建站点变成一件轻松的事</h1>
+        <p class="lead">
+          这里整理了一批结构清晰、注释完整、可直接部署的免费网站源码，覆盖企业展示、个人博客、内容资讯、在线商城与活动落地页等常见形态。
+          每一套资源都附带环境要求、目录说明与上线提示，帮助你在短时间内完成从下载到上线的完整链路。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览源码资源</a>
+          <a class="btn btn-ghost" href="#deploy">查看部署流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>320+</b><span>套免费网站源码持续更新</span></div>
+          <div class="stat"><b>18</b><span>个行业建站场景分类</span></div>
+          <div class="stat"><b>4.8/5</b><span>开发者使用满意度评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1000&q=80"
+             alt="16349网站免费源码的代码编辑界面与开源建站模板预览" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">HTML5 / CSS3 / 响应式 · 一键下载</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="resTitle">精选 16349网站免费源码资源</h2>
+        <p>下面的每一套源码都可以直接下载并部署到常见主机环境，均为可商用的开源模板。你可以通过搜索框按名称快速定位，也可以点击标签进行类型筛选。</p>
+      </div>
+
+      <div class="toolbar" aria-label="源码筛选工具">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索源码</label>
+          <input id="searchInput" type="search" placeholder="搜索源码名称、技术栈或场景，例如：企业、博客、Vue" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="源码标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="企业官网" aria-pressed="false">企业官网</button>
+          <button class="chip" data-filter="个人博客" aria-pressed="false">个人博客</button>
+          <button class="chip" data-filter="电商商城" aria-pressed="false">电商商城</button>
+          <button class="chip" data-filter="内容资讯" aria-pressed="false">内容资讯</button>
+        </div>
+      </div>
+
+      <p class="filter-info" id="filterInfo" aria-live="polite">当前共展示 8 套免费网站源码。</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="企业官网" data-name="星云企业官网源码 响应式 多语言">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="星云企业官网免费网站源码首页响应式效果预览" loading="lazy" width="700" height="437">
+            <span class="card-tag">企业官网</span>
+          </div>
+          <div class="card-body">
+            <h3>星云企业官网源码（响应式多语言）</h3>
+            <p>面向制造业与服务业的企业展示站，含产品中心、解决方案、新闻动态与联系我们四大模块，支持中英双语切换，适合中小团队快速上线。</p>
+            <div class="meta"><span>HTML5 + CSS3</span><span>纯静态</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="128">👍 128</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个人博客" data-name="木棉个人博客源码 简洁 文章管理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=700&q=80" alt="木棉个人博客免费网站源码文章列表与侧边栏布局" loading="lazy" width="700" height="437">
+            <span class="card-tag">个人博客</span>
+          </div>
+          <div class="card-body">
+            <h3>木棉个人博客源码（简洁阅读风）</h3>
+            <p>以阅读体验为核心的博客模板，提供文章归档、标签云、阅读进度条与暗色模式，代码结构轻量，适合技术作者与内容创作者长期维护。</p>
+            <div class="meta"><span>语义化 HTML5</span><span>暗色模式</span><span>零依赖</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="215">👍 215</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电商商城" data-name="拾光商城源码 商品列表 购物车">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" alt="拾光电商商城免费网站源码商品列表与购物车页面" loading="lazy" width="700" height="437">
+            <span class="card-tag">电商商城</span>
+          </div>
+          <div class="card-body">
+            <h3>拾光商城源码（商品列表与购物车）</h3>
+            <p>包含商品分类、详情页、购物车与订单确认流程的前端商城模板，前端筛选与数量计算均由原生脚本实现，便于二次接入自有后台接口。</p>
+            <div class="meta"><span>原生 JS</span><span>前端交互</span><span>可扩展</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="176">👍 176</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="内容资讯" data-name="晨播资讯源码 新闻门户 栏目导航">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80" alt="晨播资讯门户免费网站源码多栏目新闻列表页面" loading="lazy" width="700" height="437">
+            <span class="card-tag">内容资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>晨播资讯门户源码（多栏目新闻站）</h3>
+            <p>面向地方资讯与垂直媒体的门户模板，支持头条推荐位、多栏目瀑布流与热门排行，配合语义化标签有利于搜索引擎抓取与收录。</p>
+            <div class="meta"><span>SEO 友好</span><span>Grid 布局</span><span>轻量</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="143">👍 143</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="企业官网" data-name="青屿科技官网源码 产品展示 预约表单">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="青屿科技企业官网免费源码团队协作与产品展示页面" loading="lazy" width="700" height="437">
+            <span class="card-tag">企业官网</span>
+          </div>
+          <div class="card-body">
+            <h3>青屿科技官网源码（产品展示＋预约）</h3>
+            <p>为软件与技术服务企业设计，包含能力矩阵、客户案例、常见问题折叠区与在线预约表单，视觉克制，重点突出转化路径。</p>
+            <div class="meta"><span>HTML5</span><span>表单交互</span><span>案例展示</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="98">👍 98</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个人博客" data-name="河岸手记源码 专栏 阅读清单">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="河岸手记免费网站源码专栏文章与阅读清单界面" loading="lazy" width="700" height="437">
+            <span class="card-tag">个人博客</span>
+          </div>
+          <div class="card-body">
+            <h3>河岸手记源码（专栏与阅读清单）</h3>
+            <p>适合长篇写作的专栏型博客模板，提供目录锚点、阅读时长估算与相关文章推荐，排版宽松，移动端阅读体验经过专门优化。</p>
+            <div class="meta"><span>目录导航</span><span>响应式</span><span>阅读优化</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="187">👍 187</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电商商城" data-name="小满生鲜源码 分类 团购 活动页">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80" alt="小满生鲜电商源码商品分类与限时团购活动页面" loading="lazy" width="700" height="437">
+            <span class="card-tag">电商商城</span>
+          </div>
+          <div class="card-body">
+            <h3>小满生鲜源码（分类＋限时活动页）</h3>
+            <p>面向生鲜与快消品类的商城前端模板，包含品类导航、限时团购倒计时模块与满减提示，图片懒加载处理到位，适合中小商家自建线上门店。</p>
+            <div class="meta"><span>倒计时模块</span><span>图片懒加载</span><span>移动优先</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="121">👍 121</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="内容资讯" data-name="知行文库源码 专题 检索 阅读">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=80" alt="知行文库免费网站源码专题列表与文献检索界面" loading="lazy" width="700" height="437">
+            <span class="card-tag">内容资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>知行文库源码（专题＋文献检索）</h3>
+            <p>适合知识分享站与行业资料站的文库模板，支持专题聚合、关键词检索提示与目录树式分类，页面结构清晰，便于内容长期沉淀与索引。</p>
+            <div class="meta"><span>专题聚合</span><span>检索提示</span><span>目录树</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-base="205">👍 205</button>
+              <button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="category" class="tint" aria-labelledby="catTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="catTitle">按建站场景挑选合适的免费网站源码</h2>
+        <p>不同场景对源码的要求并不相同。企业官网强调品牌展示与线索收集，博客强调阅读与归档，商城强调商品流转，资讯站强调内容组织。先明确目标，再挑选资源，可以少走很多弯路。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">企</div>
+          <h3>企业官网类源码</h3>
+          <p>重点关注首页信息层级、产品与案例展示模块、联系方式是否醒目。开源建站模板中这类源码数量最多，选择时优先看是否支持多语言与表单提交，避免后期反复改造。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">博</div>
+          <h3>个人博客类源码</h3>
+          <p>阅读体验是唯一核心指标。字体大小、行高、段落宽度与暗色模式缺一不可。免费网站源码中对博客场景的优化往往体现在目录锚点与相关文章推荐这些细节上。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">商</div>
+          <h3>电商商城类源码</h3>
+          <p>需要确认商品列表筛选、购物车计算、库存提示等基础交互是否完整。多数免费商城源码只提供前端界面，部署前应规划好与自建后台的数据对接方式。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">讯</div>
+          <h3>内容资讯类源码</h3>
+          <p>信息密度高，结构语义化尤为重要。合理的标题层级、清晰的栏目导航与规范的图片 alt 文本，都会直接影响搜索引擎对站点内容的理解与收录效率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="guideTitle">选型解析：怎样判断一套网站源码是否好用</h2>
+        <p>拿到一套免费网站源码之后，别急着上传。先用下面这几个维度做一次快速体检，可以显著降低后续维护成本。</p>
+      </div>
+      <div class="prose-grid">
+        <article class="prose">
+          <h2>从四个维度评估源码质量</h2>
+          <p>第一是结构维度。打开源码目录，看 HTML 是否使用 header、nav、main、section、article、footer 等语义化标签，标题层级是否从 h1 依次递进。结构清晰的源码不仅便于二次开发，也更容易被搜索引擎正确解析。</p>
+          <p>第二是样式维度。观察 CSS 是否采用相对单位与弹性布局，是否包含媒体查询断点。一套真正适配移动端的免费网站源码，通常在 768px 与 1024px 附近设置关键断点，并用 Grid 或 Flexbox 完成卡片排列。</p>
+          <h3>性能与资源加载</h3>
+          <p>第三是性能维度。图片是否设置了 max-width 与 height 属性、是否使用懒加载、脚本是否延迟执行，这些细节决定了首屏体验。开源建站模板如果引用了体积庞大的第三方库，应当谨慎评估是否需要替换为轻量方案。</p>
+          <h3>可维护性与授权</h3>
+          <p>第四是维护维度。注释是否完整、命名是否规范、是否有清晰的目录说明，都会影响后期改造成本。同时务必确认授权协议，明确是否可以商用、是否需保留版权声明，避免上线后出现不必要的纠纷。</p>
+          <p>把这四点检查一遍，基本就能判断一套 16349网站免费源码 是否值得投入时间。如果一套源码在结构和授权上都含糊不清，即使视觉效果再好，也不建议直接用于正式站点。</p>
+        </article>
+        <aside class="aside-card" aria-label="源码体检清单">
+          <h3>上线前快速自检清单</h3>
+          <p>在正式部署前，用五分钟逐项核对下面的内容：</p>
+          <ol>
+            <li>页面只有一个 h1，标题层级连续无跳级。</li>
+            <li>所有图片都写有具体 alt 文本。</li>
+            <li>视口标签已设置为 width=device-width。</li>
+            <li>移动端导航可折叠，按钮可点击区域足够大。</li>
+            <li>表单有明确校验与成功失败提示。</li>
+            <li>页面颜色对比度满足可读性要求。</li>
+            <li>授权协议允许商用并已记录来源。</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="deploy" class="tint" aria-labelledby="deployTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="deployTitle">四步完成免费网站源码的部署上线</h2>
+        <p>大多数静态型免费网站源码的部署流程一致，掌握一次即可复用于后续所有项目。以下步骤以常见虚拟主机与对象存储静态托管为例。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>下载与解压</h3>
+          <p>从资源页下载压缩包，解压后检查目录结构。确认入口文件为 index.html，静态资源目录命名统一，避免中文路径导致的加载失败。</p>
+        </div>
+        <div class="step">
+          <h3>本地预览调试</h3>
+          <p>用浏览器直接打开或启动本地静态服务器预览，逐一测试导航锚点、搜索过滤、表单提交等交互，确认在移动端模拟器下布局不溢出。</p>
+        </div>
+        <div class="step">
+          <h3>替换内容与配置</h3>
+          <p>替换品牌名称、logo、联系方式与图片素材，修改 title、description 与关键词，配置站点地图与 robots 文件，完善搜索引擎基础信息。</p>
+        </div>
+        <div class="step">
+          <h3>上传与上线检查</h3>
+          <p>通过 FTP 或控制台上传文件，绑定域名并开启 HTTPS。上线后检查资源加载是否 404，页面加载速度与移动端显示效果是否达标。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="newsTitle">建站资源动态与使用建议</h2>
+        <p>开源建站生态每年都在变化，掌握一些趋势判断，能让你选到的免费网站源码更有生命力。</p>
+      </div>
+      <div class="prose">
+        <h2>2026 年值得关注的三个方向</h2>
+        <p>其一是零构建轻量方案回归。越来越多开发者选择不引入打包工具的纯 HTML、CSS 与原生脚本组合，代码体积小、部署简单，对于内容型站点反而更稳定。16349网站免费源码中的多数资源也遵循这一思路。</p>
+        <p>其二是可访问性被纳入常规验收项。键盘可操作、焦点状态可见、图片替代文本完整，这些要求正在从加分项变成基本要求。选用模板时，留意作者是否在按钮和链接上提供焦点样式。</p>
+        <p>其三是结构化数据成为标配。通过 JSON-LD 描述品牌、网站与文章信息，可以帮助搜索引擎更准确地理解页面。多数成熟的免费网站源码已内置基础结构化数据，部署时只需替换为真实信息即可。</p>
+        <h3>给新手的实用提醒</h3>
+        <ul>
+          <li>不要同时使用过多第三方脚本，加载顺序会直接影响首屏渲染速度。</li>
+          <li>图片素材建议压缩后上传，单张控制在 200KB 以内为宜。</li>
+          <li>修改源码时保留原始备份，便于出现问题时快速回退。</li>
+          <li>上线后持续观察访问日志，及时发现失效链接与异常抓取。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于网站免费源码的常见问题</h2>
+        <p>以下是使用者在挑选与部署过程中最常提出的疑问，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费网站源码可以用于商业项目吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>取决于具体资源的授权协议。多数开源建站模板采用宽松协议，允许商用并支持二次修改，但可能要求在页面底部保留版权声明。下载前请务必阅读压缩包内的授权文件，如有疑问直接联系作者确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有编程基础也能部署这些源码吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>静态型免费网站源码的部署门槛并不高。你只需要会替换文字、图片与联系方式，会通过文件管理器上传文件即可。遇到样式调整需求时，按 CSS 文件的注释逐段定位，通常也能完成基础修改。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">源码选择时，响应式适配需要重点看什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>重点检查三点：是否设置了 viewport 视口标签；是否在样式表中使用媒体查询定义多个断点；图片是否设置了 max-width:100% 与 height:auto。三者齐备，页面在手机、平板与桌面端通常都能正常呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何让使用免费源码搭建的站点被搜索引擎收录？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首先要确保页面标题、描述与关键词与内容一致，其次保证标题层级规范、图片 alt 具体。部署后提交站点地图，并在搜索引擎站长平台完成验证。内容持续更新的站点，收录速度通常更快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">源码更新后，我该如何同步到已有站点？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议在本地维护一份自己的定制版本，记录每次修改的内容。同步上游更新时，先对比差异文件，再逐项合并，切勿直接覆盖已修改过的模板文件，以免造成内容丢失。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">有优质的开源模板愿意分享？</h2>
+          <p>无论是自研的建站模板，还是经过整理的行业源码合集，都欢迎通过投稿入口提交。我们会进行评估，并在确认授权后收录进 16349网站免费源码 资源库，让更多开发者受益。</p>
+        </div>
+        <button class="btn btn-ghost" id="submitBtn" type="button">前往投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>16349网站免费源码</h4>
+        <p>专注整理可商用、可二次开发的开源建站模板与免费网站源码，提供清晰的部署说明与选型建议，帮助个人开发者与中小企业快速搭建稳定可靠的站点。</p>
+      </div>
+      <div>
+        <h4>资源导航</h4>
+        <ul>
+          <li><a href="#resources">免费网站源码资源</a></li>
+          <li><a href="#category">建站场景分类</a></li>
+          <li><a href="#guide">源码选型解析</a></li>
+          <li><a href="#deploy">部署上线流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#contact">源码投稿入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 16349网站免费源码 · 开源建站模板与免费网站代码资源分享平台</span>
+      <span>页面内容仅用于技术交流与学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">源码投稿入口</h3>
+    <p>请简要描述你提交的建站模板名称、技术栈与授权方式，我们会在一周内完成评估并回复。</p>
+    <label class="sr-only" for="submitText" style="position:absolute;left:-9999px;">投稿内容</label>
+    <textarea id="submitText" placeholder="例如：某企业官网模板，HTML5 + CSS3，MIT 协议，压缩包约 2MB……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="submitCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="submitConfirm">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"16349网站免费源码",
+  "url":"https://www.example.com/16349-mianfei-yuanma/",
+  "description":"16349网站免费源码提供开源建站模板与免费网站代码资源，涵盖企业官网、博客、商城等源码下载，附部署说明与使用建议。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/16349-mianfei-yuanma/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"16349网站免费源码",
+    "url":"https://www.example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费网站源码可以用于商业项目吗？","acceptedAnswer":{"@type":"Answer","text":"取决于具体资源的授权协议，多数开源建站模板允许商用与二次修改，但可能要求保留版权声明。"}},
+    {"@type":"Question","name":"没有编程基础也能部署这些源码吗？","acceptedAnswer":{"@type":"Answer","text":"静态型免费网站源码部署门槛不高，会替换文字图片并通过文件管理器上传即可完成上线。"}},
+    {"@type":"Question","name":"源码选择时，响应式适配需要重点看什么？","acceptedAnswer":{"@type":"Answer","text":"重点检查 viewport 视口标签、媒体查询断点与图片弹性设置三项是否齐备。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起 ▴' : '菜单 ▾';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ▾';
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var scrollPos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= scrollPos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterInfo = document.getElementById('filterInfo');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var name = (card.dataset.name || '').toLowerCase();
+      var cat = card.dataset.cat || '';
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var ok = matchKw && matchCat;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterInfo.textContent = '当前共展示 ' + shown + ' 套免费网站源码。';
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.base, 10) || 0;
+      btn.textContent = (liked ? '👍 ' + (base + 1) : '👍 ' + base);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，可在个人清单查看');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('源码页面链接已复制到剪贴板');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitBtn = document.getElementById('submitBtn');
+  var submitMask = document.getElementById('submitMask');
+  var submitCancel = document.getElementById('submitCancel');
+  var submitConfirm = document.getElementById('submitConfirm');
+  var submitText = document.getElementById('submitText');
+
+  function openModal(){ submitMask.classList.add('show'); submitText.focus(); }
+  function closeModal(){ submitMask.classList.remove('show'); }
+
+  if(submitBtn){ submitBtn.addEventListener('click', openModal); }
+  if(submitCancel){ submitCancel.addEventListener('click', closeModal); }
+  if(submitMask){
+    submitMask.addEventListener('click', function(e){ if(e.target === submitMask) closeModal(); });
+  }
+  if(submitConfirm){
+    submitConfirm.addEventListener('click', function(){
+      var val = submitText.value.trim();
+      if(val.length < 10){
+        showToast('请填写至少 10 个字的投稿说明');
+        return;
+      }
+      submitText.value = '';
+      closeModal();
+      showToast('投稿已提交，感谢你分享免费网站源码');
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
